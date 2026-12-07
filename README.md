@@ -69,10 +69,9 @@ node serve.mjs 18766 0.0.0.0
 
 ---
 
-## 致谢与许可
+## 许可
 
 - 本项目基于 MIT 协议开源，详见 [`LICENSE`](LICENSE)。
-- 3D 渲染体验与着色器设计灵感来自 Ann Nguyen 的 [interactive-greeting-card-skill](https://github.com/annnguyentt/interactive-greeting-card-skill)。
 - 依赖与字体许可：
   - [three.js](https://threejs.org)（MIT License）：[`assets/licenses/three.js-LICENSE.txt`](assets/licenses/three.js-LICENSE.txt)
   - [Caveat](https://fonts.google.com/specimen/Caveat)（SIL Open Font License）：[`assets/licenses/Caveat-OFL.txt`](assets/licenses/Caveat-OFL.txt)
